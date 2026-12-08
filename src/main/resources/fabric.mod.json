@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "lumine_item_history",
+  "version": "${version}",
+  "name": "Lumine Item History",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "ru.lumine.gearhistory.ItemHistory"
+    ]
+  },
+  "mixins": [
+    "lumine-item-history.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "fabric-api": "*",
+    "java": ">=25"
+  },
+  "authors": [
+    "ari3lYT"
+  ],
+  "license": "MIT",
+  "contact": {
+    "sources": "https://github.com/ari3lYT/lumine-item-history",
+    "issues": "https://github.com/ari3lYT/lumine-item-history/issues"
+  }
+}

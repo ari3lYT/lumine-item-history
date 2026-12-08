@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.lumine.gearhistory.mixin",
+  "plugin": "ru.lumine.gearhistory.mixin.HistoryMixinPlugin",
+  "mixins": ["HistoryTargets", "HistoryLootTarget"]
+}
